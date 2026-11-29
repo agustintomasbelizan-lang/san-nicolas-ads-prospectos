@@ -766,3 +766,11 @@
 | 28/11/2026 | @airesderio.baradero | Aires de Río Baradero — gastronomía (parador costero), Baradero |
 | 28/11/2026 | @energysportsanpedro | Energy Sport San Pedro — indumentaria deportiva, San Pedro |
 | 28/11/2026 | @inspirafitness_l | Inspira Fitness — indumentaria deportiva con delivery, San Pedro |
+| 29/11/2026 | @nicofalappa | Nico Falappa — DJ para eventos (fiestas/15/casamientos), San Nicolás |
+| 29/11/2026 | @maria_la_paz_eventos | María La Paz Eventos — alquiler de mobiliario/living para eventos, zona San Pedro/Baradero/Ramallo |
+| 29/11/2026 | @zurro_joyas_relojes | ZURRO Joyería-Relojería — joyería/relojería (desde 1935), San Nicolás |
+| 29/11/2026 | @lordjoyeriarelojeria | Lord Joyería Relojería — joyería/relojería (desde 2000), San Nicolás |
+| 29/11/2026 | @lucre_joyeria_relojeria | Joyería Relojería Lucre — joyería/relojería con taller propio (44 años), San Nicolás |
+| 29/11/2026 | @juncalclub | Club Juncal — club de tenis/pádel, San Nicolás |
+| 29/11/2026 | @charlieviajesok | Charlie Agencia de Viajes & Turismo — agencia de viajes, San Nicolás |
+| 29/11/2026 | @maxioviedo | Maxi Oviedo Fotografía — fotógrafo de bodas/15/familia, San Nicolás (cobertura Rosario/Ramallo/Villa Constitución) |
