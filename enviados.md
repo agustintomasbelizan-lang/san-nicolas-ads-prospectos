@@ -774,3 +774,13 @@
 | 29/11/2026 | @juncalclub | Club Juncal — club de tenis/pádel, San Nicolás |
 | 29/11/2026 | @charlieviajesok | Charlie Agencia de Viajes & Turismo — agencia de viajes, San Nicolás |
 | 29/11/2026 | @maxioviedo | Maxi Oviedo Fotografía — fotógrafo de bodas/15/familia, San Nicolás (cobertura Rosario/Ramallo/Villa Constitución) |
+| 30/11/2026 | @carabi.bebes | Carabí Bebés — accesorios para bebés (venta mayorista/minorista), San Nicolás |
+| 30/11/2026 | @doctorasilvinadiaz | Dra. Silvina Díaz — medicina estética, San Nicolás/Rosario |
+| 30/11/2026 | @dra.josefinasanchez | Dra. Josefina Sánchez — dermatología, San Nicolás |
+| 30/11/2026 | @burbujitassn | Burbujitas — indumentaria infantil/adolescente, San Nicolás |
+| 30/11/2026 | @algodonerasannicolas | Algodonera San Nicolás — textiles mayorista (desde 1946), San Nicolás |
+| 30/11/2026 | @montagne.sanpedro | Montagne San Pedro — indumentaria y calzado outdoor, San Pedro |
+| 30/11/2026 | @asestudio | AS Estudio — fotografía/videografía y edición, San Nicolás |
+| 30/11/2026 | @estudiojuridico.vz | Estudio Jurídico Videla Znidarsic y Asoc. — estudio jurídico, San Nicolás |
+| 30/11/2026 | @bewater.surfing | Be Water — alquiler y clases de kayak/SUP/windsurf, San Nicolás |
+| 30/11/2026 | @cci_sn | CCI Centro de Coaching Integral — coaching ontológico/capacitación, San Nicolás |
