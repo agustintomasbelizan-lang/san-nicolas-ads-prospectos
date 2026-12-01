@@ -784,3 +784,13 @@
 | 30/11/2026 | @estudiojuridico.vz | Estudio Jurídico Videla Znidarsic y Asoc. — estudio jurídico, San Nicolás |
 | 30/11/2026 | @bewater.surfing | Be Water — alquiler y clases de kayak/SUP/windsurf, San Nicolás |
 | 30/11/2026 | @cci_sn | CCI Centro de Coaching Integral — coaching ontológico/capacitación, San Nicolás |
+| 01/12/2026 | @favelagrillok | Favela Grill — gastronomía (parrilla/rotisería), San Pedro |
+| 01/12/2026 | @pipina.clothing | Pipina — indumentaria femenina, San Nicolás |
+| 01/12/2026 | @ochava_ind | Ochava — indumentaria mujer y hombre, San Nicolás |
+| 01/12/2026 | @gimnasio_ep123 | Gimnasio EP — entrenamiento personalizado/cross circuit, San Nicolás |
+| 01/12/2026 | @gymdeleste | Gym del Este — gimnasio (fuerza/cardio/calistenia), San Pedro |
+| 01/12/2026 | @mecanicadcsn | Mecánica DC — taller mecánico (general/electricidad/inyección), San Nicolás |
+| 01/12/2026 | @atlantica.libros | Atlántica Libros — librería (nuevos y usados), San Nicolás |
+| 01/12/2026 | @garabatolibreria_ | Librería Garabato — librería/papelería (escolar/fotocopias), San Pedro |
+| 01/12/2026 | @ferreteria.manuel | Ferretería Manuel — ferretería, San Pedro |
+| 01/12/2026 | @alemitours | AlemiTours — agencia de viajes/turismo, Villa Constitución |
