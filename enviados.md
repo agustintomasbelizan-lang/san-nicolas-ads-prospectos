@@ -794,3 +794,13 @@
 | 01/12/2026 | @garabatolibreria_ | Librería Garabato — librería/papelería (escolar/fotocopias), San Pedro |
 | 01/12/2026 | @ferreteria.manuel | Ferretería Manuel — ferretería, San Pedro |
 | 01/12/2026 | @alemitours | AlemiTours — agencia de viajes/turismo, Villa Constitución |
+| 02/12/2026 | @rotiseriaroma | Rotisería Roma — rotisería/gastronomía, San Nicolás |
+| 02/12/2026 | @morellonico | Nicolás Morello Seguros — productor asesor de seguros, San Nicolás |
+| 02/12/2026 | @delsur.dermato | Del Sur Dermatología y Medicina Estética — dermatología/estética, San Nicolás |
+| 02/12/2026 | @viviendas_san_nicolas | Viviendas San Nicolás — construcción de viviendas industrializadas, San Nicolás |
+| 02/12/2026 | @neqoficial | NEQ — estética facial/corporal y terapias holísticas, San Nicolás |
+| 02/12/2026 | @armonia.nailstudio | Armonía Nail Studio — estudio de uñas, San Nicolás |
+| 02/12/2026 | @ginecologiasn | Ginecología SN (Dra. Valeria Brignoli) — ginecología y obstetricia, San Nicolás |
+| 02/12/2026 | @ferreteriaypintureriacarrasco | Ferretería y Pinturería Carrasco — ferretería/pinturería, Baradero |
+| 02/12/2026 | @inmobiliarianoemilupano | Inmobiliaria Noemi Lupano — inmobiliaria, Baradero |
+| 02/12/2026 | @df.mecanica.03 | DFmecánica — taller mecánico (distribución/frenos/suspensión), Ramallo |
