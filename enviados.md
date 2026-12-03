@@ -804,3 +804,10 @@
 | 02/12/2026 | @ferreteriaypintureriacarrasco | Ferretería y Pinturería Carrasco — ferretería/pinturería, Baradero |
 | 02/12/2026 | @inmobiliarianoemilupano | Inmobiliaria Noemi Lupano — inmobiliaria, Baradero |
 | 02/12/2026 | @df.mecanica.03 | DFmecánica — taller mecánico (distribución/frenos/suspensión), Ramallo |
+| 03/12/2026 | @peluqueriacaninaguau | Peluquería Canina Guau — peluquería/estética canina, San Nicolás |
+| 03/12/2026 | @estudiocontable.fg | FG Estudio Contable (Fernando Giay) — estudio contable, San Nicolás |
+| 03/12/2026 | @estudiocontable_myp | Estudio Contable MYP — contadores públicos, San Nicolás |
+| 03/12/2026 | @pinc_sn | Pinc — indumentaria íntima/trajes de baño/deportiva, San Nicolás |
+| 03/12/2026 | @solidagoflores | Solidago Flores — floristería (bodas y eventos), San Nicolás |
+| 03/12/2026 | @macalana.sabores | Macalana — pastelería artesanal (tortas/masitas decoradas, sin local), San Nicolás |
+| 03/12/2026 | @san_nicolas_servicios | San Nicolás Servicios — lavandería/soluciones de limpieza de ropa, San Nicolás |
