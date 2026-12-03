@@ -811,3 +811,4 @@
 | 03/12/2026 | @solidagoflores | Solidago Flores — floristería (bodas y eventos), San Nicolás |
 | 03/12/2026 | @macalana.sabores | Macalana — pastelería artesanal (tortas/masitas decoradas, sin local), San Nicolás |
 | 03/12/2026 | @san_nicolas_servicios | San Nicolás Servicios — lavandería/soluciones de limpieza de ropa, San Nicolás |
+| 03/12/2026 | @autostadtvw | Autostadt — concesionario oficial Volkswagen, San Nicolás |
