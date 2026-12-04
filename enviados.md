@@ -812,3 +812,13 @@
 | 03/12/2026 | @macalana.sabores | Macalana — pastelería artesanal (tortas/masitas decoradas, sin local), San Nicolás |
 | 03/12/2026 | @san_nicolas_servicios | San Nicolás Servicios — lavandería/soluciones de limpieza de ropa, San Nicolás |
 | 03/12/2026 | @autostadtvw | Autostadt — concesionario oficial Volkswagen, San Nicolás |
+| 04/12/2026 | @santosshop_oficial | Santos Shop — indumentaria unisex, San Nicolás |
+| 04/12/2026 | @ferreteriagonzalezhermanos | Ferretería González Hermanos — ferretería/materiales, San Nicolás |
+| 04/12/2026 | @souvenirs_mis_abuelos | Souvenirs Mis Abuelos — regalería personalizada, San Nicolás |
+| 04/12/2026 | @canastassannicolas | Canastas San Nicolás — canastas de regalo, San Nicolás |
+| 04/12/2026 | @estamparte.serigrafia | Estamparte — serigrafía/sublimado, San Nicolás |
+| 04/12/2026 | @igasannicolas | IGA San Nicolás — escuela de gastronomía y pastelería, San Nicolás |
+| 04/12/2026 | @lapatisseriedeisabela | La Patisserie de Isabela — pastelería artesanal, San Nicolás |
+| 04/12/2026 | @la.costureria | La Costurería — costura/formación textil, San Nicolás |
+| 04/12/2026 | @techos.sn | Techos SN — techos/membranas/impermeabilización, San Nicolás |
+| 04/12/2026 | @seccoplacsannicolas | Seccoplac San Nicolás — durlock/humedad en paredes y techos, San Nicolás |
