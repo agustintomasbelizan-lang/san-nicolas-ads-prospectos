@@ -822,3 +822,13 @@
 | 04/12/2026 | @la.costureria | La Costurería — costura/formación textil, San Nicolás |
 | 04/12/2026 | @techos.sn | Techos SN — techos/membranas/impermeabilización, San Nicolás |
 | 04/12/2026 | @seccoplacsannicolas | Seccoplac San Nicolás — durlock/humedad en paredes y techos, San Nicolás |
+| 05/12/2026 | @vinicsannicolas | VINIC — vinoteca de autor, San Nicolás |
+| 05/12/2026 | @joyeriadelpaseo | Joyería y Relojería Del Paseo — joyería/relojería, San Nicolás |
+| 05/12/2026 | @centrodeesteticajazmin | Centro de Estética Jazmín — estética facial/corporal, San Nicolás |
+| 05/12/2026 | @amnaailstudio | AM Nails Studio — estudio de uñas, San Nicolás |
+| 05/12/2026 | @jumanji_fiestas | Jumanji — salón de fiestas infantiles/multieventos, San Nicolás |
+| 05/12/2026 | @lescar.autos | LesCar — compra/venta/consignación de autos con gestoría propia, San Nicolás |
+| 05/12/2026 | @tu.ramo.favorito | Ramos Dulces y Salados (Tu Ramo Favorito) — florería/ramos con delivery, San Nicolás |
+| 05/12/2026 | @loschoripanesdemarcelo | Los Choripanes de Marcelo — gastronomía/parrilla de choripán, San Nicolás |
+| 05/12/2026 | @jardj_ | Jar DJ — DJ, sonido e iluminación para eventos, San Nicolás |
+| 05/12/2026 | @sanitariossannicolas | Sanitarios San Nicolás — agua/gas/cloacas/sanitarios y griferías, San Nicolás |
