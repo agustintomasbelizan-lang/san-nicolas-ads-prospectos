@@ -832,3 +832,13 @@
 | 05/12/2026 | @loschoripanesdemarcelo | Los Choripanes de Marcelo — gastronomía/parrilla de choripán, San Nicolás |
 | 05/12/2026 | @jardj_ | Jar DJ — DJ, sonido e iluminación para eventos, San Nicolás |
 | 05/12/2026 | @sanitariossannicolas | Sanitarios San Nicolás — agua/gas/cloacas/sanitarios y griferías, San Nicolás |
+| 06/12/2026 | @inmobiliariasanpedro | Inmobiliaria San Pedro — inmobiliaria, San Pedro |
+| 06/12/2026 | @bichikidsshop | Bichi Kids Shop — ropa de bebés y niños, San Nicolás |
+| 06/12/2026 | @shoes.be.sn | Shoes BE — zapatería de mujer, San Nicolás |
+| 06/12/2026 | @tienda.sanpedro | Tienda San Pedro — uniformes escolares, San Pedro |
+| 06/12/2026 | @laramblaresto | La Nueva Rambla — parrilla/restó con delivery, Ramallo |
+| 06/12/2026 | @enigma_ramallo1 | Enigma Resto Bar — bar y restaurante, Ramallo |
+| 06/12/2026 | @solomotossan | Solo Motos San Nicolás — venta de motos, San Nicolás |
+| 06/12/2026 | @asturviajes | ASTUR Viajes — agencia de turismo, San Nicolás |
+| 06/12/2026 | @islamujeressn | Isla Mujeres SN — carteras y accesorios, San Nicolás |
+| 06/12/2026 | @do.spa.sanpedro | DO SPA SAN PEDRO — centro de estética/spa (HIFU, depilación, contorno corporal), San Pedro |
