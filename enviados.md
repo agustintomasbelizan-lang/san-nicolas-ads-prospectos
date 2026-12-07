@@ -842,3 +842,4 @@
 | 06/12/2026 | @asturviajes | ASTUR Viajes — agencia de turismo, San Nicolás |
 | 06/12/2026 | @islamujeressn | Isla Mujeres SN — carteras y accesorios, San Nicolás |
 | 06/12/2026 | @do.spa.sanpedro | DO SPA SAN PEDRO — centro de estética/spa (HIFU, depilación, contorno corporal), San Pedro |
+| 07/12/2026 | @papasalrock | Papas al Rock — gastronomía de nicho (papas rockeadas gourmet, food truck/local), San Nicolás |
