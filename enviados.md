@@ -843,3 +843,13 @@
 | 06/12/2026 | @islamujeressn | Isla Mujeres SN — carteras y accesorios, San Nicolás |
 | 06/12/2026 | @do.spa.sanpedro | DO SPA SAN PEDRO — centro de estética/spa (HIFU, depilación, contorno corporal), San Pedro |
 | 07/12/2026 | @papasalrock | Papas al Rock — gastronomía de nicho (papas rockeadas gourmet, food truck/local), San Nicolás |
+| 08/12/2026 | @boutiquebyd | Boutique — regalería/bazar, San Nicolás |
+| 08/12/2026 | @alfaperfumeriasn | Alfa Perfumería — perfumería, San Nicolás |
+| 08/12/2026 | @distribuidoradulceharina | Dulce Harina — distribuidora insumos panadería/pastelería, San Nicolás |
+| 08/12/2026 | @mipasta_ | Mi Pasta — fábrica de pastas frescas, San Nicolás |
+| 08/12/2026 | @mundopijama.sn | Mundo Pijama SN — indumentaria/pijamas, San Nicolás |
+| 08/12/2026 | @lacasadelpeinador_perfumerias | La Casa del Peinador — insumos peluquería/perfumería (mayorista), San Nicolás/Villa Constitución |
+| 08/12/2026 | @solucionesstg | Soluciones Técnicas Generales (STG) — materiales eléctricos/iluminación, San Nicolás |
+| 08/12/2026 | @electronativosn | Electro Nativo — insumos eléctricos/iluminación, San Nicolás |
+| 08/12/2026 | @crucksvilla | Crucks — panadería/medialunas premium, Villa Constitución |
+| 08/12/2026 | @pizzaiolosanpedro | Pizzaiolo San Pedro — pizzería artesanal horno a leña, San Pedro |
