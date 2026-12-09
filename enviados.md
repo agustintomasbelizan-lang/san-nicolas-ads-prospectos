@@ -853,3 +853,13 @@
 | 08/12/2026 | @electronativosn | Electro Nativo — insumos eléctricos/iluminación, San Nicolás |
 | 08/12/2026 | @crucksvilla | Crucks — panadería/medialunas premium, Villa Constitución |
 | 08/12/2026 | @pizzaiolosanpedro | Pizzaiolo San Pedro — pizzería artesanal horno a leña, San Pedro |
+| 09/12/2026 | @maggionigastronomia_vc | Walter Maggioni Gastronomía — catering de eventos, Villa Constitución |
+| 09/12/2026 | @maracuyaok.sannicolas | Maracuyá — carteras de cuero, San Nicolás |
+| 09/12/2026 | @lagranjasanpedrocabanas | Cabañas La Granja — alojamiento/turismo, San Pedro |
+| 09/12/2026 | @joaquinjoyeros | Joaquín Joyeros — joyería y relojería (desde 1977), San Nicolás |
+| 09/12/2026 | @panaderialibertadsp | Panadería Libertad SP — panadería, San Pedro |
+| 09/12/2026 | @veterinaria_mf | Veterinaria MF (Dra. Marina Farías) — veterinaria de pequeños animales y exóticos, San Pedro |
+| 09/12/2026 | @mueblesconstitucion1 | Mueblería Constitución — mueblería, Villa Constitución |
+| 09/12/2026 | @mueblesmanolo | Muebles Manolo — fabricación de muebles a medida, Villa Constitución |
+| 09/12/2026 | @nicanimals | NicAnimals — peluquería canina y accesorios, San Nicolás |
+| 09/12/2026 | @destreza.gym | Destreza Gym — entrenamiento funcional y musculación, San Pedro |
