@@ -865,11 +865,11 @@
 | 09/12/2026 | @destreza.gym | Destreza Gym — entrenamiento funcional y musculación, San Pedro |
 | 10/12/2026 | @opticabegino | Óptica Begino — óptica (desde 1983), San Pedro |
 | 10/12/2026 | @nordencabanas | Cabañas Norden — alojamiento turístico, San Pedro |
-| 10/12/2026 | @complejokayen | Complejo Kayen — cabañas y golf, San Pedro |
-| 10/12/2026 | @puntaarenacabanas | Cabañas Punta Arena — alojamiento turístico, San Pedro |
 | 10/12/2026 | @complejosafari | Complejo Safari — cabañas y pesca deportiva, San Pedro |
-| 10/12/2026 | @francisca.bra | Centro de Estética Francisca — estética (sucursal), Villa Constitución |
 | 10/12/2026 | @pandora_cafeteria | Pandora Cafetería — cafetería/pastelería de especialidad, San Pedro |
 | 10/12/2026 | @dariolabbozzetta_masajes | Darío Labbozzetta Masajes — spa de masajes terapéuticos, San Nicolás |
-| 10/12/2026 | @adosnarquitectos | ADOSN Arquitectos — estudio de arquitectura e interiorismo, San Nicolás |
-| 10/12/2026 | @arqnicovouilloud | Arq. Nicolás Vouilloud — arquitectura y construcción, San Nicolás |
+| 10/12/2026 | @cinym_sn | CINYM (Consultorios Integrados del Niño y la Mujer) — clínica pediatría/ginecología, San Nicolás |
+| 10/12/2026 | @ferreteria_constitucion1 | Ferretería Constitución — ferretería, Villa Constitución |
+| 10/12/2026 | @chivotattoo | Chivo Tattoo — estudio de tatuajes y piercing, Villa Constitución |
+| 10/12/2026 | @soulierzapatos | Soulier — calzado y marroquinería, Villa Constitución |
+| 10/12/2026 | @veterinaria.constitucion | CentroVeterinario Constitución — veterinaria, Villa Constitución |
