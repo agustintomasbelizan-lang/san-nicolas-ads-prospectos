@@ -873,3 +873,8 @@
 | 10/12/2026 | @chivotattoo | Chivo Tattoo — estudio de tatuajes y piercing, Villa Constitución |
 | 10/12/2026 | @soulierzapatos | Soulier — calzado y marroquinería, Villa Constitución |
 | 10/12/2026 | @veterinaria.constitucion | CentroVeterinario Constitución — veterinaria, Villa Constitución |
+| 12/12/2026 | @inquietamentejugueteria | Inquietamente Juguetería — juguetería didáctica/educativa y libros infantiles, San Nicolás |
+| 12/12/2026 | @cocosavach | Cocósavach — zapatería (franquicias, venta mayorista/minorista), Ramallo |
+| 12/12/2026 | @inmobiliariagaitan | Gaitán Inmobiliaria — inmobiliaria, Ramallo |
+| 12/12/2026 | @veterinariafonseca | Veterinaria Fonseca — veterinaria de grandes y pequeños animales, Baradero |
+| 12/12/2026 | @cocomiel.sustentable | Cocomiel Sustentable — accesorios de moda sustentable (reciclado de sachets), Ramallo |
