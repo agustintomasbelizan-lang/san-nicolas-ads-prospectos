@@ -878,3 +878,7 @@
 | 12/12/2026 | @inmobiliariagaitan | Gaitán Inmobiliaria — inmobiliaria, Ramallo |
 | 12/12/2026 | @veterinariafonseca | Veterinaria Fonseca — veterinaria de grandes y pequeños animales, Baradero |
 | 12/12/2026 | @cocomiel.sustentable | Cocomiel Sustentable — accesorios de moda sustentable (reciclado de sachets), Ramallo |
+| 13/12/2026 | @nk.peluqueria | NK Peluquería a Domicilio — peluquería a domicilio, San Nicolás |
+| 13/12/2026 | @templebar149 | Temple Bar (ex 2900 La Vermoutería) — gastrobar/cervecería con cocina internacional, San Nicolás |
+| 13/12/2026 | @ajenjo.bv | Ajenjo — restaurante/bar de tapas españolas, San Nicolás |
+| 13/12/2026 | @restauranteavenida.sn | Restaurante Avenida — bodegón tradicional renovado, San Nicolás |
