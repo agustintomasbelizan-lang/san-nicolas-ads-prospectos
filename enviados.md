@@ -882,3 +882,13 @@
 | 13/12/2026 | @templebar149 | Temple Bar (ex 2900 La Vermoutería) — gastrobar/cervecería con cocina internacional, San Nicolás |
 | 13/12/2026 | @ajenjo.bv | Ajenjo — restaurante/bar de tapas españolas, San Nicolás |
 | 13/12/2026 | @restauranteavenida.sn | Restaurante Avenida — bodegón tradicional renovado, San Nicolás |
+| 14/12/2026 | @la14.barberia | La 14 Barbería — barbería, San Nicolás |
+| 14/12/2026 | @farayiseguridad | Farayi Seguridad — cerrajería y seguridad electrónica, San Nicolás |
+| 14/12/2026 | @clinicaempalme | Clínica Empalme — clínica médica multiespecialidad, Villa Constitución |
+| 14/12/2026 | @candy.deco20 | Candy&Deco — juguetería/regalería/decoración, Ramallo |
+| 14/12/2026 | @el_viejo_dante | Parrilla El Viejo Dante — gastronomía/parrilla, Baradero |
+| 14/12/2026 | @hotelbarilochebaradero | Hotel Bariloche — hotelería, Baradero |
+| 14/12/2026 | @alrio_ba | AlRio Resto — gastronomía (restaurante de autor junto al río), Baradero |
+| 14/12/2026 | @posadalaamada | Posada La Amada — turismo rural/hospedaje pet-friendly, San Pedro |
+| 14/12/2026 | @casacampohotel | CasaCampo Hotel — hotel boutique, San Pedro |
+| 14/12/2026 | @carropropiedades | Carro Propiedades — inmobiliaria, San Pedro |
