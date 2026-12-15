@@ -892,3 +892,12 @@
 | 14/12/2026 | @posadalaamada | Posada La Amada — turismo rural/hospedaje pet-friendly, San Pedro |
 | 14/12/2026 | @casacampohotel | CasaCampo Hotel — hotel boutique, San Pedro |
 | 14/12/2026 | @carropropiedades | Carro Propiedades — inmobiliaria, San Pedro |
+| 15/12/2026 | @transportepintor | Transporte Pintor — mudanzas/fletes/logística, San Pedro |
+| 15/12/2026 | @helbersalinas | Helber Salinas Fotografía — fotografía de bodas/eventos, Villa Constitución |
+| 15/12/2026 | @centrogar.muebles | Centrogar (división muebles/colchonería) — colchonería, Villa Constitución |
+| 15/12/2026 | @conlospiesenelcielo.20 | Con los pies en el cielo — diseño/ambientación floral para eventos, Villa Constitución |
+| 15/12/2026 | @espacioganeshabaradero | Espacio Ganesha — centro de sanación/retiros y cursos de formación, Baradero |
+| 15/12/2026 | @utopias_de_maria | Utopías de María — accesorios y deco home de diseño propio, Baradero |
+| 15/12/2026 | @olgabraillardcarteras | Olga Braillard — marroquinería (carteras/mochilas de cuero), Baradero |
+| 15/12/2026 | @barwdrinks | Barwdrinks — barra móvil de coctelería de autor para eventos, San Nicolás |
+| 15/12/2026 | @puntoycomaartesanales | Punto y Coma Artesanales — alfajores artesanales gourmet, Ramallo |
