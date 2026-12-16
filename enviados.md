@@ -901,3 +901,13 @@
 | 15/12/2026 | @olgabraillardcarteras | Olga Braillard — marroquinería (carteras/mochilas de cuero), Baradero |
 | 15/12/2026 | @barwdrinks | Barwdrinks — barra móvil de coctelería de autor para eventos, San Nicolás |
 | 15/12/2026 | @puntoycomaartesanales | Punto y Coma Artesanales — alfajores artesanales gourmet, Ramallo |
+| 16/12/2026 | @edgardoroccaehijos | Edgardo Rocca e Hijos — repuestos del automotor, San Nicolás |
+| 16/12/2026 | @lubrisanpedro | Lubricentro San Pedro — lubricentro/servicio automotor, San Pedro |
+| 16/12/2026 | @autopartessavio | Autopartes Savio — autopartes y accesorios, San Nicolás |
+| 16/12/2026 | @bicicleteriavillanueva | Bicicletería Villanueva — venta/reparación de bicicletas, Villa Constitución |
+| 16/12/2026 | @corralonspositosanpedro | Empresa Sposito (Sucursal San Pedro) — corralón/materiales de construcción, San Pedro |
+| 16/12/2026 | @dam_maestromayordeobras | Constructora D.A.M. — maestro mayor de obras/construcción, San Pedro |
+| 16/12/2026 | @edificioalcazarsn | Edificio Alcázar — desarrollo inmobiliario, San Nicolás |
+| 16/12/2026 | @escueladearte501 | Escuela de Arte Liliana Grinberg — academia de arte/danza/teatro, San Nicolás |
+| 16/12/2026 | @salsaybachata.sannicolas | Salsa y Bachata San Nicolás — escuela de baile social, San Nicolás |
+| 16/12/2026 | @plantineselyuyito | Platines El Yuyito — vivero/producción de plantines, San Pedro |
