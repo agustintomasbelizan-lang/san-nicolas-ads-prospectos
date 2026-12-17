@@ -911,3 +911,13 @@
 | 16/12/2026 | @escueladearte501 | Escuela de Arte Liliana Grinberg — academia de arte/danza/teatro, San Nicolás |
 | 16/12/2026 | @salsaybachata.sannicolas | Salsa y Bachata San Nicolás — escuela de baile social, San Nicolás |
 | 16/12/2026 | @plantineselyuyito | Platines El Yuyito — vivero/producción de plantines, San Pedro |
+| 17/12/2026 | @m.i.estetica | M.I Depilación y Estética — estética/depilación, Villa Constitución |
+| 17/12/2026 | @funcionalgimsr | Funcional Gim — gimnasio/Pilates Reformer, Villa Constitución |
+| 17/12/2026 | @ccbaradero | Centro Baradero — consultorios médicos, Baradero |
+| 17/12/2026 | @estetica_luly_cabrera | Estética Luly Cabrera — estética (HIFU/depilación definitiva), Baradero |
+| 17/12/2026 | @lbcalzados_baradero | LB Calzados Baradero — zapatería, Baradero |
+| 17/12/2026 | @superdelmueble.ok | Supermercado del Mueble — mueblería/colchonería, San Nicolás |
+| 17/12/2026 | @ammaviajesyturismo | Amma Viajes y Turismo — agencia de turismo, San Nicolás |
+| 17/12/2026 | @iv.sannico | Inglés Vivencial San Nicolás — academia de idiomas, San Nicolás |
+| 17/12/2026 | @ferreteriasarmiento_sanpedro | Ferretería Sarmiento — ferretería, San Pedro |
+| 17/12/2026 | @jm.amoblamientos.5 | JM Amoblamientos — mueblería/amoblamientos a medida, San Pedro |
