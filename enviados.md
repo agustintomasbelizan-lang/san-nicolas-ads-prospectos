@@ -921,3 +921,13 @@
 | 17/12/2026 | @iv.sannico | Inglés Vivencial San Nicolás — academia de idiomas, San Nicolás |
 | 17/12/2026 | @ferreteriasarmiento_sanpedro | Ferretería Sarmiento — ferretería, San Pedro |
 | 17/12/2026 | @jm.amoblamientos.5 | JM Amoblamientos — mueblería/amoblamientos a medida, San Pedro |
+| 18/12/2026 | @rocknmoresn | Rock n' More — instrumentos musicales/tienda de rock, San Nicolás |
+| 18/12/2026 | @compusiarts | Compusi Arts — tecnología/PC gaming, San Nicolás |
+| 18/12/2026 | @indianhome_ | Indian Home — deco/diseño de interiores, San Nicolás y Rosario |
+| 18/12/2026 | @ramallo_automoviles | Automotora Ramallo — concesionaria de autos, Ramallo |
+| 18/12/2026 | @autosportvillaramallo | Autosport Villa Ramallo — concesionaria de autos, Ramallo |
+| 18/12/2026 | @clinicadermoesteticamaribel | Clínica Estética Maribel — medicina estética, San Pedro |
+| 18/12/2026 | @thproducciones.baradero | Th Producciones — producción de eventos, Baradero |
+| 18/12/2026 | @panaderiapirespan | Pires Pan — panadería/rotisería/fiambrería, San Pedro |
+| 18/12/2026 | @lava.contitucionsl | Lavadero Constitución — lavadero y detailing automotor, Villa Constitución |
+| 18/12/2026 | @garabatos_fiestasinfantiles | Garabatos — salón de fiestas infantiles, Villa Ramallo (Ramallo) |
