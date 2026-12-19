@@ -931,3 +931,13 @@
 | 18/12/2026 | @panaderiapirespan | Pires Pan — panadería/rotisería/fiambrería, San Pedro |
 | 18/12/2026 | @lava.contitucionsl | Lavadero Constitución — lavadero y detailing automotor, Villa Constitución |
 | 18/12/2026 | @garabatos_fiestasinfantiles | Garabatos — salón de fiestas infantiles, Villa Ramallo (Ramallo) |
+| 19/12/2026 | @layonelnails | LAYONEL Peluquería y Estética — peluquería/estética, Villa Constitución |
+| 19/12/2026 | @silk.estetica.y.bienestar | Silk Estética y Bienestar — medicina estética/estética facial-corporal, Villa Constitución |
+| 19/12/2026 | @cabanasdosnogales | Cabañas Dos Nogales — turismo/alojamiento, San Pedro |
+| 19/12/2026 | @alpinasdesanpedro | Cabañas Alpinas de San Pedro — turismo/alojamiento (pileta/quincho), San Pedro |
+| 19/12/2026 | @vidrieriadamisglass | Vidriería Dami's Glass — vidriería/aberturas/carpintería de aluminio, San Nicolás |
+| 19/12/2026 | @muebleria.gonzalezbarral | Mueblería González Barral — mueblería/colchonería/blanquería, Baradero |
+| 19/12/2026 | @animalesaludables20 | Animales Saludables — veterinaria/pet shop, San Pedro |
+| 19/12/2026 | @df.estetica | DF Estética — depilación definitiva/estética/kinesiología dermatofuncional, San Nicolás |
+| 19/12/2026 | @ferreteriavictoria2022 | Ferretería Victoria — ferretería/materiales de construcción, Baradero |
+| 19/12/2026 | @pizzeriasanpedro | Pizzería San Pedro — gastronomía (pizzería/restaurante/café), San Pedro |
