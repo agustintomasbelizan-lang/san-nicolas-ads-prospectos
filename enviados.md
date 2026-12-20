@@ -941,3 +941,13 @@
 | 19/12/2026 | @df.estetica | DF Estética — depilación definitiva/estética/kinesiología dermatofuncional, San Nicolás |
 | 19/12/2026 | @ferreteriavictoria2022 | Ferretería Victoria — ferretería/materiales de construcción, Baradero |
 | 19/12/2026 | @pizzeriasanpedro | Pizzería San Pedro — gastronomía (pizzería/restaurante/café), San Pedro |
+| 20/12/2026 | @inkzonetattooarg | Ink Zone — estudio de tatuajes y piercing, Baradero |
+| 20/12/2026 | @africabaradero | AFRICA Calzado & Accesorios — zapatería, Baradero |
+| 20/12/2026 | @distribuidora_quilsa | Quilsa San Pedro Baradero — distribuidora de bebidas, San Pedro y Baradero |
+| 20/12/2026 | @lubricentroelvasco | Lubricentro "El Vasco" — lubricentro y accesorios automotor, Baradero |
+| 20/12/2026 | @bazar.sanpedro | Bazar San Pedro — bazar/regalería, San Pedro |
+| 20/12/2026 | @club_rental_sn | Club Rental SN — alquiler de herramientas y maquinaria vial, San Nicolás |
+| 20/12/2026 | @rocamoracalzados_ | Rocamora Calzados Exclusivos — zapatería, Villa Constitución |
+| 20/12/2026 | @acren.sa | ACREN Agroinsumos — insumos agropecuarios (semillas/fertilizantes), Ramallo |
+| 20/12/2026 | @reydistribucion | Rey Distribución — distribuidora mayorista de alimentos, San Pedro |
+| 20/12/2026 | @casa_simonatto | Casa Simonatto — papelería/insumos de oficina mayorista y minorista, San Nicolás |
