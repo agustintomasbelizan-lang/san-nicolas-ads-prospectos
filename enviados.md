@@ -951,3 +951,13 @@
 | 20/12/2026 | @acren.sa | ACREN Agroinsumos — insumos agropecuarios (semillas/fertilizantes), Ramallo |
 | 20/12/2026 | @reydistribucion | Rey Distribución — distribuidora mayorista de alimentos, San Pedro |
 | 20/12/2026 | @casa_simonatto | Casa Simonatto — papelería/insumos de oficina mayorista y minorista, San Nicolás |
+| 21/12/2026 | @veterinariapetshopping | Veterinaria Petshopping — veterinaria/pet shop, San Nicolás |
+| 21/12/2026 | @parrielestribo | El Estribo San Pedro — gastronomía/parrilla, San Pedro |
+| 21/12/2026 | @sportivorestobaradero | Sportivo Resto y Café — gastronomía, Baradero |
+| 21/12/2026 | @hotel.boutique.baradero | Hotel Boutique & Restaurant — turismo/alojamiento y gastronomía, Baradero |
+| 21/12/2026 | @elsolardemaian | El Solar de Maian — mueblería, Baradero |
+| 21/12/2026 | @induma_boutique | Induma — indumentaria femenina/asesoría de imagen, San Pedro |
+| 21/12/2026 | @belle.estetica_ | Belle Estética — medicina estética, San Pedro |
+| 21/12/2026 | @deamoressn | DEAMORES — distribuidora mayorista/minorista de marcas importadas, San Nicolás |
+| 21/12/2026 | @elpotrerosp_ | El Potrero — indumentaria deportiva de fútbol, San Pedro |
+| 21/12/2026 | @cementodeco | Cemento.Deco — decoración en cemento, San Nicolás |
