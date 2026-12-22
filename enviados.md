@@ -961,3 +961,13 @@
 | 21/12/2026 | @deamoressn | DEAMORES — distribuidora mayorista/minorista de marcas importadas, San Nicolás |
 | 21/12/2026 | @elpotrerosp_ | El Potrero — indumentaria deportiva de fútbol, San Pedro |
 | 21/12/2026 | @cementodeco | Cemento.Deco — decoración en cemento, San Nicolás |
+| 22/12/2026 | @lospolloshermanos201 | Pollería (Los Pollos Hermanos) — avícola/pollería, San Nicolás |
+| 22/12/2026 | @calzadoslopez63 | Calzados López — zapatería familiar (desde 1969), San Nicolás |
+| 22/12/2026 | @loladolores.pizzeria | Pizzería Lola Dolores — gastronomía/pizzería, San Nicolás |
+| 22/12/2026 | @littlekissok | Little Kiss — indumentaria/accesorios, San Nicolás |
+| 22/12/2026 | @casa.de.herrajes | Casa de Herrajes — herrajes para muebles y obra, Villa Constitución |
+| 22/12/2026 | @altasgafas_oficial | Altas Gafas — animación/entretenimiento de eventos, Villa Constitución |
+| 22/12/2026 | @paprikaa.catering | Paprika Catering — catering de eventos, Villa Constitución |
+| 22/12/2026 | @knelaspa | Knela Spa Centro de Uñas y Estética — estética/manicura, San Nicolás |
+| 22/12/2026 | @variedades_san_pedro_1 | Variedades San Pedro #1 — bazar/variedades, San Pedro |
+| 22/12/2026 | @genesis.pelu.barber | Génesis Peluquería & Barbería — peluquería/barbería, Baradero |
