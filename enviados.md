@@ -971,3 +971,13 @@
 | 22/12/2026 | @knelaspa | Knela Spa Centro de Uñas y Estética — estética/manicura, San Nicolás |
 | 22/12/2026 | @variedades_san_pedro_1 | Variedades San Pedro #1 — bazar/variedades, San Pedro |
 | 22/12/2026 | @genesis.pelu.barber | Génesis Peluquería & Barbería — peluquería/barbería, Baradero |
+| 23/12/2026 | @litayanianios | Lita & Añaños — librería/papelería (2 sucursales), San Nicolás |
+| 23/12/2026 | @propiedadesrf | Propiedades RF — inmobiliaria (ventas/alquileres/tasaciones), Villa Constitución |
+| 23/12/2026 | @gimnasio_guaso_san_pedro | Guaso Gym — gimnasio de musculación/fisicoculturismo (desde 1992), San Pedro |
+| 23/12/2026 | @beautyblink.ok | Beauty Blink — centro de estética/depilación láser, San Nicolás |
+| 23/12/2026 | @karly_lenceria | Karly Lencería — lencería y ropa interior, San Pedro |
+| 23/12/2026 | @seryo.73 | SER YO — estampados personalizados (indumentaria/rubro gastronómico), San Pedro |
+| 23/12/2026 | @carmelo.baradero | Cabañas "El Carmelo" — turismo/alojamiento, Baradero |
+| 23/12/2026 | @puestadelsol3 | Alquiler Cabañas Puesta del Sol — turismo/alojamiento, Baradero |
+| 23/12/2026 | @heladeria.libereco.sp | Libereco Helados San Pedro — heladería artesanal (franquicia desde 2023), San Pedro |
+| 23/12/2026 | @juegan.todos | Juegan Todos Materiales Deportivos — artículos deportivos, San Nicolás |
