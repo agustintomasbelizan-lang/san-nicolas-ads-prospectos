@@ -981,3 +981,13 @@
 | 23/12/2026 | @puestadelsol3 | Alquiler Cabañas Puesta del Sol — turismo/alojamiento, Baradero |
 | 23/12/2026 | @heladeria.libereco.sp | Libereco Helados San Pedro — heladería artesanal (franquicia desde 2023), San Pedro |
 | 23/12/2026 | @juegan.todos | Juegan Todos Materiales Deportivos — artículos deportivos, San Nicolás |
+| 24/12/2026 | @floatersn | Floater San Nicolás — tienda de ropa, San Nicolás |
+| 24/12/2026 | @agusteamstampados | Agusteam Estampados — estampados/serigrafía, San Nicolás |
+| 24/12/2026 | @rp_disenios | RP Diseño Integral — diseño gráfico/imprenta, San Nicolás |
+| 24/12/2026 | @casireinasgirls | Casi Reinas — indumentaria femenina/juvenil, San Nicolás |
+| 24/12/2026 | @argentinadetectores | Garrett Argentina Detectores de Metales — venta de detectores de metales, San Nicolás |
+| 24/12/2026 | @satelectronicasp | Sat Electrónica — celulares y electrónica, San Pedro |
+| 24/12/2026 | @raffi_calzados | Raffi Calzados — zapatería (Villa Constitución y San Nicolás) |
+| 24/12/2026 | @bennazarinmobiliaria | Bennazar Inmobiliaria — inmobiliaria, San Pedro |
+| 24/12/2026 | @lasindias.sanpedro | Las Indias San Pedro — tienda de ropa, San Pedro |
+| 24/12/2026 | @fiambresfacundosp | Artesanales Facundo — fiambrería/charcutería artesanal, San Pedro |
