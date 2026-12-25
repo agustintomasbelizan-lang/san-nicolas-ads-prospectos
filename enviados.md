@@ -991,3 +991,13 @@
 | 24/12/2026 | @bennazarinmobiliaria | Bennazar Inmobiliaria — inmobiliaria, San Pedro |
 | 24/12/2026 | @lasindias.sanpedro | Las Indias San Pedro — tienda de ropa, San Pedro |
 | 24/12/2026 | @fiambresfacundosp | Artesanales Facundo — fiambrería/charcutería artesanal, San Pedro |
+| 25/12/2026 | @apartcentrodeptos | Apart Centro Deptos — alquiler temporario de departamentos amoblados, San Nicolás |
+| 25/12/2026 | @magin.ploteos | MAGIN — ploteos vehiculares y gráfica, San Nicolás |
+| 25/12/2026 | @calcostyle_sn | CalcoStyle — gráfica vehicular y calcomanías, San Nicolás |
+| 25/12/2026 | @panditasbbs | Pandita's — indumentaria y calzado infantil (mayorista/minorista), San Nicolás |
+| 25/12/2026 | @joyeriajoaquin | Joyería Joaquín — joyería/relojería (40 años), San Nicolás |
+| 25/12/2026 | @athenajoyeros | Athena Joyería y Relojería — joyería/relojería, San Nicolás |
+| 25/12/2026 | @hotelbarrancassanpedro | Hotel Barrancas San Pedro — turismo/alojamiento, San Pedro |
+| 25/12/2026 | @tinyhousessp_ | San Pedro Tiny Houses — turismo/alojamiento experiencial, San Pedro |
+| 25/12/2026 | @epicx.lasport | Epicx LaSport — indumentaria deportiva personalizada, Villa Ramallo |
+| 25/12/2026 | @camberlandramallo | Camberland — spa y Chaira Restó Gourmet (hotel/spa/gastronomía), Ramallo |
