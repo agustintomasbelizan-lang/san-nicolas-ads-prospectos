@@ -1001,3 +1001,13 @@
 | 25/12/2026 | @tinyhousessp_ | San Pedro Tiny Houses — turismo/alojamiento experiencial, San Pedro |
 | 25/12/2026 | @epicx.lasport | Epicx LaSport — indumentaria deportiva personalizada, Villa Ramallo |
 | 25/12/2026 | @camberlandramallo | Camberland — spa y Chaira Restó Gourmet (hotel/spa/gastronomía), Ramallo |
+| 26/12/2026 | @wingsbikes | Wings Bikes — bicicletería (distribuidor oficial Specialized), San Nicolás |
+| 26/12/2026 | @baladoabogados | Balado Abogados — estudio jurídico (ART/tránsito/sucesiones), San Nicolás |
+| 26/12/2026 | @estudiojuridico.vz | Estudio Jurídico Videla Znidarsic y Asoc. — estudio jurídico, San Nicolás |
+| 26/12/2026 | @avya.jardinmaternal | Avya Jardín Maternal — jardín maternal/guardería, San Nicolás |
+| 26/12/2026 | @jardinestrellade | Jardín Estrella de la Mañana — jardín maternal, San Nicolás |
+| 26/12/2026 | @aforo.teatro | AFORO Teatro — compañía/escuela de teatro, San Nicolás |
+| 26/12/2026 | @distribuidora.insudrop | Distribuidora Insudrop — insumos de higiene y limpieza profesional (mayorista), San Nicolás |
+| 26/12/2026 | @allendecarpinteria | Carpintero Allende — carpintería/ebanistería, muebles a medida, San Nicolás |
+| 26/12/2026 | @daniel.carpinteria | Daniel Carpintería — muebles a medida y restauración, San Nicolás |
+| 26/12/2026 | @laesperanzaamoblamientosok | La Esperanza Amoblamientos — mueblería de pino (minorista/mayorista), San Nicolás |
