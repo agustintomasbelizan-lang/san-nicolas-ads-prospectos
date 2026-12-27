@@ -1011,3 +1011,13 @@
 | 26/12/2026 | @allendecarpinteria | Carpintero Allende — carpintería/ebanistería, muebles a medida, San Nicolás |
 | 26/12/2026 | @daniel.carpinteria | Daniel Carpintería — muebles a medida y restauración, San Nicolás |
 | 26/12/2026 | @laesperanzaamoblamientosok | La Esperanza Amoblamientos — mueblería de pino (minorista/mayorista), San Nicolás |
+| 27/12/2026 | @plegadossannicolas | Plegados San Nicolás — aberturas de aluminio y chapa, San Nicolás |
+| 27/12/2026 | @jr.electricista | JR Electricista — electricista (urgencias 24hs), La Emilia, San Nicolás |
+| 27/12/2026 | @acestudiolsm | Estudio de Arquitectura LSM — arquitectura/dirección de obra, San Nicolás |
+| 27/12/2026 | @burpeesgym_efd | Burpees Gym EFD — gimnasio funcional/zumba, San Nicolás |
+| 27/12/2026 | @cefidesannicolas | Cefide San Nicolás — gimnasio/pilates/kinesiología, San Nicolás |
+| 27/12/2026 | @loschcerveza | Lösch Cerveza — cervecería artesanal premiada, Ramallo |
+| 27/12/2026 | @itec_rafael_de_aguiar | ITEC Instituto Tecnológico Rafael de Aguiar — formación técnica, San Nicolás |
+| 27/12/2026 | @blaisepascalinstituto | Instituto Superior Blaise Pascal — formación terciaria privada, San Nicolás |
+| 27/12/2026 | @dsconsultoresrrhh | DS Consultores RRHH — consultoría RRHH/capacitación laboral, San Nicolás |
+| 27/12/2026 | @electromundohogar | Electromundo — electrodomésticos mayorista/minorista, Villa Ramallo |
