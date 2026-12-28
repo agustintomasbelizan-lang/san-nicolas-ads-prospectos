@@ -1021,3 +1021,13 @@
 | 27/12/2026 | @blaisepascalinstituto | Instituto Superior Blaise Pascal — formación terciaria privada, San Nicolás |
 | 27/12/2026 | @dsconsultoresrrhh | DS Consultores RRHH — consultoría RRHH/capacitación laboral, San Nicolás |
 | 27/12/2026 | @electromundohogar | Electromundo — electrodomésticos mayorista/minorista, Villa Ramallo |
+| 28/12/2026 | @dmcortinados | DM Cortinados — toldos y cortinas a medida, San Nicolás |
+| 28/12/2026 | @rollerhomesn | RollerHome — cortinas roller/verticales/paneles a medida, San Nicolás |
+| 28/12/2026 | @sannicolas_farmacia | Farmacia San Nicolás — farmacia, San Nicolás |
+| 28/12/2026 | @mcolor_pinturerias | M Color Pinturerías — pinturería, San Nicolás |
+| 28/12/2026 | @donboscocristal | Don Bosco Cristal SRL — vidriería (vidrios, espejos, colocación), San Nicolás |
+| 28/12/2026 | @crisger.seguridad | Crisger Seguridad — EPP/indumentaria laboral e industrial (mayorista/minorista), San Nicolás |
+| 28/12/2026 | @ceadiasannicolas | Ceadia — centro de día/rehabilitación para personas con discapacidad, San Nicolás |
+| 28/12/2026 | @kafoscoffee | KAFOS — cafetería de especialidad, San Nicolás |
+| 28/12/2026 | @masajes.estetica.mym | Masajes y Estética M&M — spa/centro de estética (maderoterapia, láser), Villa Constitución |
+| 28/12/2026 | @farmaciaparodiconcaran | Farmacia Parodi — farmacia, Villa Ramallo |
