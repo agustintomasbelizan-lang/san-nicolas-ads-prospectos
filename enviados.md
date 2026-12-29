@@ -1031,3 +1031,13 @@
 | 28/12/2026 | @kafoscoffee | KAFOS — cafetería de especialidad, San Nicolás |
 | 28/12/2026 | @masajes.estetica.mym | Masajes y Estética M&M — spa/centro de estética (maderoterapia, láser), Villa Constitución |
 | 28/12/2026 | @farmaciaparodiconcaran | Farmacia Parodi — farmacia, Villa Ramallo |
+| 29/12/2026 | @dieteticalacumbre | Dietética La Cumbre — dietética/herboristería, San Pedro |
+| 29/12/2026 | @vinotecavyc | Vinos & Cía — vinoteca, Baradero |
+| 29/12/2026 | @clubdepescaynauticabaradero | Club de Pesca y Náutica Baradero — amarre/guardería náutica/camping, Baradero |
+| 29/12/2026 | @donandrespescabaradero | Don Andrés Pesca Baradero — turismo de pesca y hospedaje en isla, Baradero |
+| 29/12/2026 | @truckrepsrl | Truck Rep S.R.L. — repuestos para camiones y acoplados, San Nicolás |
+| 29/12/2026 | @vivero_latini_ | Vivero Latini — vivero mayorista/minorista, San Nicolás |
+| 29/12/2026 | @durban.tallerintegral | Durban Taller Integral — chapa y pintura/aseguradoras, San Pedro |
+| 29/12/2026 | @ortopedia_dynamic_san_predro | Ortopedia Dynamic — ortopedia/calzado a medida, San Pedro |
+| 29/12/2026 | @ortopedia.sanpedro | Ortopedia San Pedro — ortopedia, San Pedro |
+| 29/12/2026 | @parapentesn | Parapente San Nicolás — escuela de parapente/vuelos de bautismo, San Nicolás |
