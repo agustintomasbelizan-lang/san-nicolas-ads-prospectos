@@ -1041,3 +1041,13 @@
 | 29/12/2026 | @ortopedia_dynamic_san_predro | Ortopedia Dynamic — ortopedia/calzado a medida, San Pedro |
 | 29/12/2026 | @ortopedia.sanpedro | Ortopedia San Pedro — ortopedia, San Pedro |
 | 29/12/2026 | @parapentesn | Parapente San Nicolás — escuela de parapente/vuelos de bautismo, San Nicolás |
+| 31/12/2026 | @bottierxedra | Bottier Xedra — zapatería, San Nicolás |
+| 31/12/2026 | @kinesia.sn | Kinesia — consultorio de kinesiología y fisiatría, San Nicolás |
+| 31/12/2026 | @centrokaylash | Centro Kaylash — centro de bienestar (biodanza/yoga/pilates), San Nicolás |
+| 31/12/2026 | @fotografiandosn | Fotografiando San Nicolás — fotógrafo (Mauricio Báez), San Nicolás |
+| 31/12/2026 | @circocloset | Circo Closet — moda circular/ropa de segunda mano, San Nicolás |
+| 31/12/2026 | @muchamuchacha_ | Muchamuchacha — indumentaria, San Nicolás |
+| 31/12/2026 | @accesoriosmaryleiva | Mary Leiva Accesorios — bijouterie/accesorios, San Nicolás |
+| 31/12/2026 | @libreria_argentum | Librería Argéntum — librería escolar/artística, San Nicolás |
+| 31/12/2026 | @baltica.sn | Báltica Accesorios — joyería/bijouterie, San Nicolás |
+| 31/12/2026 | @panaderiatomas | Panadería Tomas — panadería, San Nicolás |
