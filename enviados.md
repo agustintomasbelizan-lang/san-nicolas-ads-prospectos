@@ -1051,3 +1051,13 @@
 | 31/12/2026 | @libreria_argentum | Librería Argéntum — librería escolar/artística, San Nicolás |
 | 31/12/2026 | @baltica.sn | Báltica Accesorios — joyería/bijouterie, San Nicolás |
 | 31/12/2026 | @panaderiatomas | Panadería Tomas — panadería, San Nicolás |
+| 01/01/2027 | @lumax35 | LUMAX — indumentaria deportiva, San Nicolás |
+| 01/01/2027 | @uniformesraivarsn | Uniformes Raivar — uniformes escolares, San Nicolás |
+| 01/01/2027 | @elabrojalforrajes | El Abrojal Forrajería — forrajería/agropecuaria, San Nicolás |
+| 01/01/2027 | @omsushivc | Om Sushi — sushi artesanal con delivery, Villa Constitución |
+| 01/01/2027 | @paris.ce | París Centro de Estética y Bienestar — estética, Villa Constitución |
+| 01/01/2027 | @vino.rojo.bodegon | Bodegón Vino Rojo — gastronomía/bodegón, San Pedro |
+| 01/01/2027 | @atiempo.san_pedro | A Tiempo SP — indumentaria femenina, San Pedro |
+| 01/01/2027 | @eltoritopulperia | El Torito Pulpería — pulpería histórica/turismo-gastronomía, Baradero |
+| 01/01/2027 | @gs_mecanica_baradero | GS Mecánica — taller mecánico, Baradero |
+| 01/01/2027 | @heladosbalbaranibaradero | Helados Balbarani — heladería artesanal, Baradero |
