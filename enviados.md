@@ -1061,3 +1061,13 @@
 | 01/01/2027 | @eltoritopulperia | El Torito Pulpería — pulpería histórica/turismo-gastronomía, Baradero |
 | 01/01/2027 | @gs_mecanica_baradero | GS Mecánica — taller mecánico, Baradero |
 | 01/01/2027 | @heladosbalbaranibaradero | Helados Balbarani — heladería artesanal, Baradero |
+| 02/01/2027 | @dl.ferreteria | Districon Julio Conti (DL Ferretería) — ferretería industrial/agropecuaria, San Nicolás |
+| 02/01/2027 | @grafica.sannicolas | Industrias Gráficas San Nicolás S.A. — imprenta/gráfica, San Nicolás |
+| 02/01/2027 | @colegio_sannicolasdebari | Colegio San Nicolás de Bari — colegio privado (maternal/inicial/primaria), San Nicolás |
+| 02/01/2027 | @adgautos | ADG Autos — concesionaria de autos usados y 0km, San Nicolás |
+| 02/01/2027 | @picubarberia | Picu Barbería — barbería, San Nicolás |
+| 02/01/2027 | @diagnovetsp | Veterinaria Diagnovet — clínica veterinaria, San Pedro |
+| 02/01/2027 | @opticapinblack | Óptica PinBlack — óptica, San Pedro |
+| 02/01/2027 | @camelia_boutique | Camelia Boutique — indumentaria femenina, Villa Constitución |
+| 02/01/2027 | @centerbeauty_estetic | Centro de Estética (Center Beauty) — centro de estética, Baradero |
+| 02/01/2027 | @candelaguarneri.estudio | Candela Guarneri Estudio de Belleza — estética/belleza, Baradero |
